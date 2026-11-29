@@ -3,44 +3,1091 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Perspective Counseling, LLC | St. Louis, MO</title>
+  <title>Perspective. Counseling for Wellness &amp; Wisdom | Melynda Heienickle, MA, LPC-S, RPT, EMDR</title>
+  <meta name="description" content="Trauma-informed counseling, EMDR, and Play Therapy in St. Peters, MO and online across Missouri. Melynda Heienickle, MA, LPC-S, RPT, EMDR supports children, teens, adults, and couples.">
+  <meta property="og:title" content="Perspective. Counseling for Wellness &amp; Wisdom">
+  <meta property="og:description" content="In-person counseling in St. Peters, MO and telehealth across Missouri. Specializing in EMDR, Play Therapy, trauma, anxiety, and attachment-focused care.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://perspectivecounselingstl.com/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
+    :root {
+      --bg-cream: #FAF8F5;
+      --bg-white: #FFFFFF;
+      --bg-sage-tint: #EEF4F1;
+      --bg-sand: #F3EFE8;
+      --sage: #386659;
+      --sage-dark: #294D43;
+      --sage-light: #5C8B7D;
+      --terracotta: #B26A52;
+      --text-main: #1E293B;
+      --text-muted: #475569;
+      --text-soft: #64748B;
+      --border: #E5DFD3;
+      --shadow-sm: 0 2px 10px rgba(30, 41, 59, 0.04);
+      --shadow-md: 0 10px 30px rgba(30, 41, 59, 0.07);
+      --radius: 14px;
+      --max-w: 1120px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #f8fafc;
-      color: #1e293b;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: "Lora", Georgia, serif;
+      color: var(--text-main);
+      line-height: 1.25;
+      margin-top: 0;
+    }
+
+    a {
+      color: var(--sage);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Header / Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 248, 245, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      min-height: 76px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none !important;
+    }
+
+    .brand-name {
+      font-family: "Lora", Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--sage-dark);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-tag {
+      font-size: 0.78rem;
+      color: var(--text-soft);
+      font-weight: 500;
+      letter-spacing: 0.02em;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    nav a.nav-link {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      font-weight: 500;
+    }
+
+    nav a.nav-link:hover {
+      color: var(--sage-dark);
+      text-decoration: none;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.78rem 1.35rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      text-decoration: none !important;
+    }
+
+    .btn-primary {
+      background-color: var(--sage);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--sage-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--sage-dark);
+      border-color: var(--sage);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--bg-sage-tint);
+    }
+
+    .btn-sm {
+      padding: 0.55rem 1.1rem;
+      font-size: 0.88rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 4.5rem 0 3.75rem;
+      background: radial-gradient(circle at top right, #EAF2EE 0%, var(--bg-cream) 58%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.9fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--sage);
+      background: var(--bg-sage-tint);
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 1.15rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 3.8vw, 3rem);
+      font-weight: 600;
+      margin-bottom: 1.15rem;
+      color: #142420;
+    }
+
+    .hero p.lead {
+      font-size: 1.12rem;
+      color: var(--text-muted);
+      margin-bottom: 1.85rem;
+      max-width: 58ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-bottom: 2rem;
+    }
+
+    .trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      padding-top: 1.35rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .trust-strip span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .trust-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--terracotta);
+      display: inline-block;
+    }
+
+    .hero-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
+      box-shadow: var(--shadow-md);
+    }
+
+    .hero-card h2 {
+      font-size: 1.3rem;
+      margin-bottom: 0.65rem;
+      color: var(--sage-dark);
+    }
+
+    .hero-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0 1.4rem;
+    }
+
+    .hero-card li {
+      padding: 0.55rem 0;
+      border-bottom: 1px solid #F1EDE4;
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .hero-card li:last-child {
+      border-bottom: none;
+    }
+
+    .hero-card li strong {
+      color: var(--text-main);
+    }
+
+    /* Sections */
+    section {
+      padding: 4.25rem 0;
+    }
+
+    section.alt-bg {
+      background-color: var(--bg-white);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 2.5rem;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.65rem, 2.8vw, 2.2rem);
+      margin-bottom: 0.65rem;
+    }
+
+    .section-head p {
+      color: var(--text-muted);
+      margin: 0;
+      font-size: 1.02rem;
+    }
+
+    /* Specialty Cards */
+    .cards-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.35rem;
+    }
+
+    .card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.65rem 1.5rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+
+    section.alt-bg .card {
+      background: var(--bg-cream);
+    }
+
+    .card-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--sage-dark);
+      background: var(--bg-sage-tint);
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      margin-bottom: 0.9rem;
+    }
+
+    .card h3 {
+      font-size: 1.18rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.93rem;
+      margin: 0;
+    }
+
+    /* About / Approach */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.35fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .portrait-frame {
+      background: linear-gradient(155deg, var(--bg-sage-tint) 0%, var(--bg-sand) 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2.5rem 2rem;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .monogram {
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 1.25rem;
+      border-radius: 50%;
+      background: var(--sage);
+      color: #FFFFFF;
       display: flex;
       align-items: center;
       justify-content: center;
-      min-height: 100vh;
+      font-family: "Lora", Georgia, serif;
+      font-size: 2.1rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .portrait-frame h3 {
+      font-size: 1.28rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .portrait-creds {
+      color: var(--sage-dark);
+      font-weight: 600;
+      font-size: 0.92rem;
+      margin-bottom: 1rem;
+    }
+
+    .membership-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    .badge-strip {
+      margin-top: 2.5rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
       text-align: center;
-      padding: 1.5rem;
     }
-    main {
-      max-width: 520px;
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
+
+    .badge-strip-label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-soft);
+      margin-bottom: 1.15rem;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .badge-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 2.5rem 2rem;
-      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+      padding: 0.85rem 1.35rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-sm);
     }
-    h1 {
-      margin: 0 0 0.75rem;
-      font-size: 1.75rem;
-      color: #0f172a;
+
+    .badge-card img {
+      height: 64px;
+      width: auto;
+      max-width: 190px;
+      object-fit: contain;
+      display: block;
     }
-    p {
+
+    .pill {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.3rem 0.75rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .approach-points {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .approach-box {
+      background: var(--bg-cream);
+      border-left: 3px solid var(--sage);
+      padding: 0.95rem 1.1rem;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .approach-box strong {
+      display: block;
+      font-size: 0.95rem;
+      color: var(--text-main);
+      margin-bottom: 0.2rem;
+    }
+
+    .approach-box span {
+      font-size: 0.87rem;
+      color: var(--text-muted);
+    }
+
+    /* Insurance & Steps */
+    .insurance-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 2.25rem;
+      align-items: start;
+    }
+
+    .insurer-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.85rem;
+      margin: 1.25rem 0 1.5rem;
+    }
+
+    .insurer-item {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.9rem 1rem;
+      font-weight: 600;
+      font-size: 0.94rem;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .check {
+      color: var(--sage);
+      font-weight: 700;
+    }
+
+    .steps-box {
+      background: var(--bg-sage-tint);
+      border: 1px solid #D1E1D9;
+      border-radius: var(--radius);
+      padding: 1.85rem;
+    }
+
+    .steps-box h3 {
+      font-size: 1.25rem;
+      margin-bottom: 1.1rem;
+      color: var(--sage-dark);
+    }
+
+    .step {
+      display: flex;
+      gap: 0.95rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .step:last-of-type {
+      margin-bottom: 1.4rem;
+    }
+
+    .step-num {
+      width: 28px;
+      height: 28px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: var(--sage);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+
+    .step strong {
+      display: block;
+      font-size: 0.96rem;
+    }
+
+    .step p {
+      margin: 0.15rem 0 0;
+      font-size: 0.89rem;
+      color: var(--text-muted);
+    }
+
+    /* Location & Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    .contact-card {
+      background: var(--bg-cream);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
+    }
+
+    .contact-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .contact-row {
+      margin-bottom: 1rem;
+      font-size: 0.97rem;
+      color: var(--text-muted);
+    }
+
+    .contact-row strong {
+      display: block;
+      color: var(--text-main);
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.2rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #1B2B26;
+      color: #D7E0DC;
+      padding: 3rem 0 2.25rem;
+      font-size: 0.88rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    footer h4 {
+      font-family: "Lora", Georgia, serif;
+      color: #FFFFFF;
+      margin: 0 0 0.65rem;
+      font-size: 1.05rem;
+    }
+
+    footer a {
+      color: #B7D4C9;
+    }
+
+    footer ul {
+      list-style: none;
+      padding: 0;
       margin: 0;
-      line-height: 1.6;
-      color: #475569;
+    }
+
+    footer li {
+      margin-bottom: 0.45rem;
+    }
+
+    .crisis-note {
+      margin-top: 1.5rem;
+      font-size: 0.82rem;
+      color: #A7B8B1;
+      line-height: 1.55;
+    }
+
+    /* Office Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.35rem;
+    }
+
+    .gallery-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      margin: 0;
+    }
+
+    .gallery-card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-card figcaption {
+      padding: 0.85rem 1.1rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .hero-grid,
+      .about-grid,
+      .insurance-grid,
+      .contact-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cards-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      nav a.nav-link {
+        display: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .cards-4,
+      .gallery-grid,
+      .approach-points,
+      .insurer-list {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 3rem 0 2.75rem;
+      }
+
+      section {
+        padding: 3rem 0;
+      }
     }
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "Perspective. Counseling for Wellness & Wisdom",
+    "url": "https://perspectivecounselingstl.com/",
+    "telephone": "+1-636-362-4551",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "4650 Mexico Road",
+      "addressLocality": "St. Peters",
+      "addressRegion": "MO",
+      "postalCode": "63376",
+      "addressCountry": "US"
+    },
+    "areaServed": ["St. Peters, MO", "St. Charles County, MO", "St. Louis, MO", "Missouri (Telehealth)"],
+    "founder": {
+      "@type": "Person",
+      "name": "Melynda Heienickle",
+      "jobTitle": "Licensed Professional Counselor Supervisor (LPC-S), Registered Play Therapist (RPT), Certified EMDR Practitioner"
+    }
+  }
+  </script>
 </head>
 <body>
-  <main>
-    <h1>Perspective Counseling, LLC</h1>
-    <p>Hello World — our new website is coming soon.</p>
+
+  <header>
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">
+        <span class="brand-name">Perspective.</span>
+        <span class="brand-tag">Counseling for Wellness &amp; Wisdom</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#about" class="nav-link">About Melynda</a>
+        <a href="#office" class="nav-link">Our Space</a>
+        <a href="#insurance" class="nav-link">Insurance</a>
+        <a href="#contact" class="nav-link">Location</a>
+        <a href="https://care.headway.co/providers/melynda-heienickle" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Schedule via Headway</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">St. Peters, MO &amp; Missouri Telehealth</span>
+          <h1>Warm, trauma-informed counseling for children, adults, and families.</h1>
+          <p class="lead">
+            Life transitions, trauma, and relational wounds don't have to be carried alone. With a holistic blend of
+            <strong>Adlerian psychology, Attachment Theory, Play Therapy, and EMDR</strong>, we work together at your pace toward lasting wellness and wisdom.
+          </p>
+          <div class="hero-actions">
+            <a href="https://care.headway.co/providers/melynda-heienickle" target="_blank" rel="noopener" class="btn btn-primary">Book Appointment on Headway</a>
+            <a href="tel:+16363624551" class="btn btn-outline">Call (636) 362-4551</a>
+          </div>
+          <div class="trust-strip">
+            <span><i class="trust-dot"></i> Melynda Heienickle, MA, LPC-S</span>
+            <span><i class="trust-dot"></i> Registered Play Therapist (RPT)</span>
+            <span><i class="trust-dot"></i> EMDR Certified (EMDRIA)</span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Practice Quick Details">
+          <h2>At a Glance</h2>
+          <p style="margin:0; color:var(--text-muted); font-size:0.93rem;">
+            In-person counseling in St. Charles County &amp; virtual telehealth across Missouri.
+          </p>
+          <ul>
+            <li><strong>Clients Served</strong> <span>Children, Teens, Adults &amp; Couples</span></li>
+            <li><strong>Session Options</strong> <span>In-Person &amp; Telehealth</span></li>
+            <li><strong>Office</strong> <span>4650 Mexico Rd, St. Peters</span></li>
+            <li><strong>Phone</strong> <span><a href="tel:+16363624551">(636) 362-4551</a></span></li>
+            <li><strong>Insurance</strong> <span>In-Network via Headway</span></li>
+          </ul>
+          <a href="https://www.psychologytoday.com/us/therapists/melynda-heienickle-saint-peters-mo/426381" target="_blank" rel="noopener" class="btn btn-outline" style="width:100%;">
+            View Verified Psychology Today Profile
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>How We Can Work Together</h2>
+          <p>
+            Every person and family brings a unique story. Sessions are collaborative, accepting, and grounded in both nervous-system science and practical support.
+          </p>
+        </div>
+
+        <div class="cards-4">
+          <article class="card">
+            <span class="card-badge">Trauma Care</span>
+            <h3>EMDR &amp; Trauma Recovery</h3>
+            <p>
+              Certified EMDR therapy (EMDRIA) supporting autonomic nervous-system healing from past trauma, overwhelming experiences, and attachment wounds.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-badge">Children &amp; Teens</span>
+            <h3>Play Therapy (RPT)</h3>
+            <p>
+              Developmentally attuned Registered Play Therapy led by a former elementary teacher and school counselor—helping kids process big feelings safely.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-badge">Individuals</span>
+            <h3>Anxiety, Mood &amp; Transitions</h3>
+            <p>
+              Support for anxiety, depression, student life pressures, parenting stress, and major life changes using holistic, strength-based care.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-badge">Relational</span>
+            <h3>Couples &amp; Family Therapy</h3>
+            <p>
+              Attachment-informed counseling that helps couples and families rebuild trust, strengthen communication, and deepen emotional safety.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Approach -->
+    <section id="about" class="alt-bg">
+      <div class="container about-grid">
+        <div class="portrait-frame">
+          <img src="IMG_2995.JPG" alt="Melynda Heienickle, MA, LPC-S, RPT, EMDR" style="width:100%;max-width:280px;height:auto;border-radius:12px;margin:0 auto 1.25rem;display:block;border:3px solid #FFFFFF;box-shadow:0 8px 24px rgba(30,41,59,0.12);">
+          <h3>Melynda Heienickle</h3>
+          <div class="portrait-creds">MA, LPC-S, RPT, EMDR</div>
+          <p style="font-size:0.9rem; color:var(--text-muted); margin:0;">
+            Licensed Professional Counselor Supervisor, Registered Play Therapist, and Certified EMDR Practitioner serving St. Peters, St. Charles, and the greater St. Louis community.
+          </p>
+          <div class="membership-pills">
+            <span class="pill">ACA Member</span>
+            <span class="pill">APT Member</span>
+            <span class="pill">EMDRIA Member</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-head" style="margin-bottom:1.25rem;">
+            <h2>Meet Melynda &amp; My Approach</h2>
+          </div>
+          <p style="color:var(--text-muted); margin-top:0;">
+            Before entering private counseling practice, I spent years working closely with children and families as an
+            <strong>elementary school teacher, parent educator, and trained school counselor</strong>. That experience shapes everything I do today—whether I am sitting on the floor with a young child in Play Therapy or helping an adult untangle years of stress and trauma.
+          </p>
+          <p style="color:var(--text-muted);">
+            My work is rooted in an <strong>Adlerian Theoretical Perspective</strong>—which views each person holistically within their relationships and community—woven together with Attachment Theory, neuropsychology, and trauma-informed care (including EMDR training through the Trauma Institute &amp; Child Trauma Institute).
+          </p>
+
+          <div class="approach-points">
+            <div class="approach-box">
+              <strong>Adlerian &amp; Holistic</strong>
+              <span>Focused on meaning, belonging, encouragement, and practical forward movement.</span>
+            </div>
+            <div class="approach-box">
+              <strong>Attachment &amp; Brain-Based</strong>
+              <span>Addresses how trauma and relationships shape the autonomic nervous system.</span>
+            </div>
+            <div class="approach-box">
+              <strong>Warm &amp; Accepting</strong>
+              <span>A calm, collaborative space where children, teens, and adults feel genuinely heard.</span>
+            </div>
+            <div class="approach-box">
+              <strong>Educator Roots</strong>
+              <span>Deep real-world fluency with school challenges, parenting, and child development.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container badge-strip" aria-label="Professional Memberships and Certifications">
+        <div class="badge-strip-label">Professional Memberships &amp; Certifications</div>
+        <div class="badge-row">
+          <div class="badge-card">
+            <img src="professionalmembershipbadges/IMG_3455.png" alt="EMDRIA - EMDR Certified Therapist">
+          </div>
+          <div class="badge-card">
+            <img src="professionalmembershipbadges/IMG_3456.jpeg" alt="Association for Play Therapy (APT)">
+          </div>
+          <div class="badge-card">
+            <img src="professionalmembershipbadges/IMG_2986.jpeg" alt="American Counseling Association (ACA)">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Therapy Space -->
+    <section id="office">
+      <div class="container">
+        <div class="section-head">
+          <h2>Our Therapy Space</h2>
+          <p>
+            Stepping into counseling for the first time can feel unfamiliar. Here is a look inside my St. Peters office—designed to feel calm, private, and welcoming from the moment you arrive.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img src="officephotos/IMG_1556.jpeg" alt="Warm counseling sofa and seating area at Perspective Counseling" loading="lazy">
+            <figcaption>Warm, comfortable seating for individuals, couples, and families</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="officephotos/IMG_0002.jpeg" alt="Therapy armchair beside sunlit office window and credentials" loading="lazy">
+            <figcaption>Quiet, natural-light setting on Mexico Road</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="officephotos/IMG_8777.jpeg" alt="Perspective Counseling welcome table and cards" loading="lazy">
+            <figcaption>Thoughtful, welcoming details throughout the suite</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="officephotos/IMG_8768.jpeg" alt="Hope stone sculpture by sunlit therapy window" loading="lazy">
+            <figcaption>A grounded space built around hope and healing</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="officephotos/IMG_8767.jpeg" alt="Peace planter and greenery in the therapy room" loading="lazy">
+            <figcaption>Calm, natural elements to help your nervous system settle</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="officephotos/IMG_8770.jpeg" alt="Trust the next chapter wall art in office" loading="lazy">
+            <figcaption>Supportive, encouraging space for your next chapter</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Insurance & Getting Started -->
+    <section id="insurance" class="alt-bg">
+      <div class="container insurance-grid">
+        <div>
+          <div class="section-head" style="margin-bottom:1rem;">
+            <h2>Insurance &amp; Payment Options</h2>
+            <p>
+              I partner with <strong>Headway</strong> to make verifying benefits, scheduling, and insurance billing clear and straightforward—with no surprise bills.
+            </p>
+          </div>
+
+          <div class="insurer-list" aria-label="Accepted Insurance Plans">
+            <div class="insurer-item"><span class="check">&#10003;</span> Aetna</div>
+            <div class="insurer-item"><span class="check">&#10003;</span> Cigna</div>
+            <div class="insurer-item"><span class="check">&#10003;</span> Anthem Blue Cross &amp; Blue Shield</div>
+            <div class="insurer-item"><span class="check">&#10003;</span> Ascension (SmartHealth)</div>
+            <div class="insurer-item"><span class="check">&#10003;</span> Carelon Behavioral Health</div>
+            <div class="insurer-item"><span class="check">&#10003;</span> Out-of-Network SuperBills</div>
+          </div>
+
+          <p style="font-size:0.9rem; color:var(--text-soft); margin:0;">
+            Not sure what your exact copay or deductible looks like? Headway checks your benefits instantly before you book.
+          </p>
+        </div>
+
+        <div class="steps-box">
+          <h3>Getting Started Is Simple</h3>
+          <div class="step">
+            <div class="step-num">1</div>
+            <div>
+              <strong>Check Insurance &amp; Availability</strong>
+              <p>Open my Headway profile to confirm your plan and view open appointment times.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <div>
+              <strong>Choose In-Person or Telehealth</strong>
+              <p>Meet in my St. Peters office on Mexico Road or securely online from anywhere in Missouri.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <div>
+              <strong>Reach Out Anytime</strong>
+              <p>Have questions before booking? Call <a href="tel:+16363624551">(636) 362-4551</a>.</p>
+            </div>
+          </div>
+          <a href="https://care.headway.co/providers/melynda-heienickle" target="_blank" rel="noopener" class="btn btn-primary" style="width:100%;">
+            Check Coverage &amp; Book on Headway
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Location -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-head">
+          <h2>Office Location &amp; Contact</h2>
+          <p>Conveniently located in St. Peters, Missouri, serving St. Charles County and the greater St. Louis metro area.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Visit or Call</h3>
+            <div class="contact-row">
+              <strong>Practice</strong>
+              Perspective. Counseling for Wellness &amp; Wisdom
+            </div>
+            <div class="contact-row">
+              <strong>Address</strong>
+              4650 Mexico Road, St. Peters, MO 63376<br>
+              <a href="https://www.google.com/maps/search/?api=1&query=4650+Mexico+Road+St.+Peters+MO+63376" target="_blank" rel="noopener">Open in Google Maps &rarr;</a>
+            </div>
+            <div class="contact-row">
+              <strong>Phone</strong>
+              <a href="tel:+16363624551">(636) 362-4551</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <h3>Connect Online</h3>
+            <div class="contact-row">
+              <strong>Scheduling &amp; Insurance</strong>
+              <a href="https://care.headway.co/providers/melynda-heienickle" target="_blank" rel="noopener">Book &amp; Verify Benefits on Headway &rarr;</a>
+            </div>
+            <div class="contact-row">
+              <strong>Clinical Directory</strong>
+              <a href="https://www.psychologytoday.com/us/therapists/melynda-heienickle-saint-peters-mo/426381" target="_blank" rel="noopener">Psychology Today Verified Profile &rarr;</a>
+            </div>
+            <div class="contact-row" style="margin-bottom:0;">
+              <strong>Professional Memberships</strong>
+              American Counseling Association (ACA)<br>
+              Association for Play Therapy (APT)<br>
+              EMDR International Association (EMDRIA)
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Perspective. Counseling for Wellness &amp; Wisdom</h4>
+          <p style="margin:0; color:#B7C7C1;">
+            Melynda Heienickle, MA, LPC-S, RPT, EMDR<br>
+            4650 Mexico Road, St. Peters, MO 63376<br>
+            <a href="tel:+16363624551">(636) 362-4551</a>
+          </p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About Melynda</a></li>
+            <li><a href="#insurance">Insurance</a></li>
+            <li><a href="#contact">Office &amp; Location</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Appointments &amp; Profiles</h4>
+          <ul>
+            <li><a href="https://care.headway.co/providers/melynda-heienickle" target="_blank" rel="noopener">Headway Scheduling</a></li>
+            <li><a href="https://www.psychologytoday.com/us/therapists/melynda-heienickle-saint-peters-mo/426381" target="_blank" rel="noopener">Psychology Today Profile</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=4650+Mexico+Road+St.+Peters+MO+63376" target="_blank" rel="noopener">Google Maps Directions</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="crisis-note">
+        <strong>Crisis Support Notice:</strong> This website is for informational purposes and does not provide emergency services. If you or someone you know is experiencing a mental health emergency, please call or text <strong>988</strong> to reach the Suicide &amp; Crisis Lifeline, call <strong>911</strong>, or go to your nearest emergency room.
+      </p>
+      <p class="crisis-note" style="margin-top:0.75rem;">
+        &copy; 2026 Perspective. Counseling for Wellness &amp; Wisdom. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
 </body>
 </html>
