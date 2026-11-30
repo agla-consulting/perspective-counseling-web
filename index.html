@@ -27,707 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg-cream: #FAF8F5;
-      --bg-white: #FFFFFF;
-      --bg-sage-tint: #EEF4F1;
-      --bg-sand: #F3EFE8;
-      --sage: #386659;
-      --sage-dark: #294D43;
-      --sage-light: #5C8B7D;
-      --terracotta: #B26A52;
-      --text-main: #1E293B;
-      --text-muted: #475569;
-      --text-soft: #64748B;
-      --border: #E5DFD3;
-      --shadow-sm: 0 2px 10px rgba(30, 41, 59, 0.04);
-      --shadow-md: 0 10px 30px rgba(30, 41, 59, 0.07);
-      --radius: 14px;
-      --max-w: 1120px;
-    }
-
-    *, *::before, *::after {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: var(--bg-cream);
-      color: var(--text-main);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    h1, h2, h3, .serif {
-      font-family: "Lora", Georgia, serif;
-      color: var(--text-main);
-      line-height: 1.25;
-      margin-top: 0;
-    }
-
-    a {
-      color: var(--sage);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .container {
-      max-width: var(--max-w);
-      margin: 0 auto;
-      padding: 0 1.5rem;
-    }
-
-    /* Header / Nav */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(250, 248, 245, 0.94);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav-wrap {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1.25rem;
-      min-height: 76px;
-    }
-
-    .brand {
-      display: flex;
-      flex-direction: column;
-      text-decoration: none !important;
-    }
-
-    .brand-name {
-      font-family: "Lora", Georgia, serif;
-      font-size: 1.45rem;
-      font-weight: 700;
-      color: var(--sage-dark);
-      letter-spacing: -0.01em;
-    }
-
-    .brand-tag {
-      font-size: 0.78rem;
-      color: var(--text-soft);
-      font-weight: 500;
-      letter-spacing: 0.02em;
-    }
-
-    nav {
-      display: flex;
-      align-items: center;
-      gap: 1.5rem;
-    }
-
-    nav a.nav-link {
-      color: var(--text-muted);
-      font-size: 0.94rem;
-      font-weight: 500;
-    }
-
-    nav a.nav-link:hover {
-      color: var(--sage-dark);
-      text-decoration: none;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.5rem;
-      padding: 0.78rem 1.35rem;
-      border-radius: 999px;
-      font-weight: 600;
-      font-size: 0.94rem;
-      transition: all 0.2s ease;
-      cursor: pointer;
-      border: 1.5px solid transparent;
-      text-decoration: none !important;
-    }
-
-    .btn-primary {
-      background-color: var(--sage);
-      color: #FFFFFF;
-    }
-
-    .btn-primary:hover {
-      background-color: var(--sage-dark);
-      transform: translateY(-1px);
-    }
-
-    .btn-outline {
-      background-color: transparent;
-      color: var(--sage-dark);
-      border-color: var(--sage);
-    }
-
-    .btn-outline:hover {
-      background-color: var(--bg-sage-tint);
-    }
-
-    .btn-sm {
-      padding: 0.55rem 1.1rem;
-      font-size: 0.88rem;
-    }
-
-    /* Hero */
-    .hero {
-      padding: 4.5rem 0 3.75rem;
-      background: radial-gradient(circle at top right, #EAF2EE 0%, var(--bg-cream) 58%);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.25fr 0.9fr;
-      gap: 3rem;
-      align-items: center;
-    }
-
-    .eyebrow {
-      display: inline-block;
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.09em;
-      color: var(--sage);
-      background: var(--bg-sage-tint);
-      padding: 0.35rem 0.85rem;
-      border-radius: 999px;
-      margin-bottom: 1.15rem;
-    }
-
-    .hero h1 {
-      font-size: clamp(2.1rem, 3.8vw, 3rem);
-      font-weight: 600;
-      margin-bottom: 1.15rem;
-      color: #142420;
-    }
-
-    .hero p.lead {
-      font-size: 1.12rem;
-      color: var(--text-muted);
-      margin-bottom: 1.85rem;
-      max-width: 58ch;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.9rem;
-      margin-bottom: 2rem;
-    }
-
-    .trust-strip {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem 1.5rem;
-      padding-top: 1.35rem;
-      border-top: 1px solid var(--border);
-      font-size: 0.88rem;
-      color: var(--text-muted);
-      font-weight: 500;
-    }
-
-    .trust-strip span {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-    }
-
-    .trust-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background-color: var(--terracotta);
-      display: inline-block;
-    }
-
-    .hero-card {
-      background: var(--bg-white);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 2rem;
-      box-shadow: var(--shadow-md);
-    }
-
-    .hero-card h2 {
-      font-size: 1.3rem;
-      margin-bottom: 0.65rem;
-      color: var(--sage-dark);
-    }
-
-    .hero-card ul {
-      list-style: none;
-      padding: 0;
-      margin: 1rem 0 1.4rem;
-    }
-
-    .hero-card li {
-      padding: 0.55rem 0;
-      border-bottom: 1px solid #F1EDE4;
-      font-size: 0.94rem;
-      color: var(--text-muted);
-      display: flex;
-      justify-content: space-between;
-      gap: 0.75rem;
-    }
-
-    .hero-card li:last-child {
-      border-bottom: none;
-    }
-
-    .hero-card li strong {
-      color: var(--text-main);
-    }
-
-    /* Sections */
-    section {
-      padding: 4.25rem 0;
-    }
-
-    section.alt-bg {
-      background-color: var(--bg-white);
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .section-head {
-      max-width: 680px;
-      margin-bottom: 2.5rem;
-    }
-
-    .section-head h2 {
-      font-size: clamp(1.65rem, 2.8vw, 2.2rem);
-      margin-bottom: 0.65rem;
-    }
-
-    .section-head p {
-      color: var(--text-muted);
-      margin: 0;
-      font-size: 1.02rem;
-    }
-
-    /* Specialty Cards */
-    .cards-4 {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 1.35rem;
-    }
-
-    .card {
-      background: var(--bg-white);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.65rem 1.5rem;
-      box-shadow: var(--shadow-sm);
-      display: flex;
-      flex-direction: column;
-    }
-
-    section.alt-bg .card {
-      background: var(--bg-cream);
-    }
-
-    .card-badge {
-      display: inline-block;
-      align-self: flex-start;
-      font-size: 0.74rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--sage-dark);
-      background: var(--bg-sage-tint);
-      padding: 0.25rem 0.65rem;
-      border-radius: 6px;
-      margin-bottom: 0.9rem;
-    }
-
-    .card h3 {
-      font-size: 1.18rem;
-      margin-bottom: 0.6rem;
-    }
-
-    .card p {
-      color: var(--text-muted);
-      font-size: 0.93rem;
-      margin: 0;
-    }
-
-    /* About / Approach */
-    .about-grid {
-      display: grid;
-      grid-template-columns: 0.85fr 1.35fr;
-      gap: 3rem;
-      align-items: center;
-    }
-
-    .portrait-frame {
-      background: linear-gradient(155deg, var(--bg-sage-tint) 0%, var(--bg-sand) 100%);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 2.5rem 2rem;
-      text-align: center;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .monogram {
-      width: 112px;
-      height: 112px;
-      margin: 0 auto 1.25rem;
-      border-radius: 50%;
-      background: var(--sage);
-      color: #FFFFFF;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: "Lora", Georgia, serif;
-      font-size: 2.1rem;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-    }
-
-    .portrait-frame h3 {
-      font-size: 1.28rem;
-      margin-bottom: 0.25rem;
-    }
-
-    .portrait-creds {
-      color: var(--sage-dark);
-      font-weight: 600;
-      font-size: 0.92rem;
-      margin-bottom: 1rem;
-    }
-
-    .membership-pills {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 0.5rem;
-      margin-top: 1rem;
-    }
-
-    .badge-strip {
-      margin-top: 2.5rem;
-      padding-top: 2rem;
-      border-top: 1px solid var(--border);
-      text-align: center;
-    }
-
-    .badge-strip-label {
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--text-soft);
-      margin-bottom: 1.15rem;
-    }
-
-    .badge-row {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      align-items: center;
-      gap: 1.5rem;
-    }
-
-    .badge-card {
-      background: #FFFFFF;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 0.85rem 1.35rem;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .badge-card img {
-      height: 64px;
-      width: auto;
-      max-width: 190px;
-      object-fit: contain;
-      display: block;
-    }
-
-    .pill {
-      background: var(--bg-white);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 0.3rem 0.75rem;
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--text-muted);
-    }
-
-    .approach-points {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1rem;
-      margin-top: 1.5rem;
-    }
-
-    .approach-box {
-      background: var(--bg-cream);
-      border-left: 3px solid var(--sage);
-      padding: 0.95rem 1.1rem;
-      border-radius: 0 8px 8px 0;
-    }
-
-    .approach-box strong {
-      display: block;
-      font-size: 0.95rem;
-      color: var(--text-main);
-      margin-bottom: 0.2rem;
-    }
-
-    .approach-box span {
-      font-size: 0.87rem;
-      color: var(--text-muted);
-    }
-
-    /* Insurance & Steps */
-    .insurance-grid {
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 2.25rem;
-      align-items: start;
-    }
-
-    .insurer-list {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 0.85rem;
-      margin: 1.25rem 0 1.5rem;
-    }
-
-    .insurer-item {
-      background: var(--bg-white);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 0.9rem 1rem;
-      font-weight: 600;
-      font-size: 0.94rem;
-      color: var(--text-main);
-      display: flex;
-      align-items: center;
-      gap: 0.55rem;
-    }
-
-    .check {
-      color: var(--sage);
-      font-weight: 700;
-    }
-
-    .steps-box {
-      background: var(--bg-sage-tint);
-      border: 1px solid #D1E1D9;
-      border-radius: var(--radius);
-      padding: 1.85rem;
-    }
-
-    .steps-box h3 {
-      font-size: 1.25rem;
-      margin-bottom: 1.1rem;
-      color: var(--sage-dark);
-    }
-
-    .step {
-      display: flex;
-      gap: 0.95rem;
-      margin-bottom: 1.1rem;
-    }
-
-    .step:last-of-type {
-      margin-bottom: 1.4rem;
-    }
-
-    .step-num {
-      width: 28px;
-      height: 28px;
-      flex-shrink: 0;
-      border-radius: 50%;
-      background: var(--sage);
-      color: #FFFFFF;
-      font-weight: 700;
-      font-size: 0.85rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-top: 2px;
-    }
-
-    .step strong {
-      display: block;
-      font-size: 0.96rem;
-    }
-
-    .step p {
-      margin: 0.15rem 0 0;
-      font-size: 0.89rem;
-      color: var(--text-muted);
-    }
-
-    /* Location & Contact */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 2rem;
-    }
-
-    .contact-card {
-      background: var(--bg-cream);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 2rem;
-    }
-
-    .contact-card h3 {
-      font-size: 1.25rem;
-      margin-bottom: 1rem;
-    }
-
-    .contact-row {
-      margin-bottom: 1rem;
-      font-size: 0.97rem;
-      color: var(--text-muted);
-    }
-
-    .contact-row strong {
-      display: block;
-      color: var(--text-main);
-      font-size: 0.84rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      margin-bottom: 0.2rem;
-    }
-
-    /* Footer */
-    footer {
-      background: #1B2B26;
-      color: #D7E0DC;
-      padding: 3rem 0 2.25rem;
-      font-size: 0.88rem;
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr;
-      gap: 2rem;
-      padding-bottom: 2rem;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    footer h4 {
-      font-family: "Lora", Georgia, serif;
-      color: #FFFFFF;
-      margin: 0 0 0.65rem;
-      font-size: 1.05rem;
-    }
-
-    footer a {
-      color: #B7D4C9;
-    }
-
-    footer ul {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-
-    footer li {
-      margin-bottom: 0.45rem;
-    }
-
-    .crisis-note {
-      margin-top: 1.5rem;
-      font-size: 0.82rem;
-      color: #A7B8B1;
-      line-height: 1.55;
-    }
-
-    /* Office Gallery */
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.35rem;
-    }
-
-    .gallery-card {
-      background: var(--bg-white);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow-sm);
-      margin: 0;
-    }
-
-    .gallery-card img {
-      width: 100%;
-      height: auto;
-      aspect-ratio: 4 / 3;
-      object-fit: cover;
-      display: block;
-    }
-
-    .gallery-card figcaption {
-      padding: 0.85rem 1.1rem;
-      font-size: 0.9rem;
-      font-weight: 500;
-      color: var(--text-muted);
-    }
-
-    /* Responsive */
-    @media (max-width: 960px) {
-      .gallery-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .hero-grid,
-      .about-grid,
-      .insurance-grid,
-      .contact-grid,
-      .footer-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .cards-4 {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      nav a.nav-link {
-        display: none;
-      }
-    }
-
-    @media (max-width: 600px) {
-      .cards-4,
-      .gallery-grid,
-      .approach-points,
-      .insurer-list {
-        grid-template-columns: 1fr;
-      }
-
-      .hero {
-        padding: 3rem 0 2.75rem;
-      }
-
-      section {
-        padding: 3rem 0;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="/styles.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -784,6 +84,36 @@
             { "@type": "Organization", "name": "American Counseling Association (ACA)" },
             { "@type": "Organization", "name": "Association for Play Therapy (APT)" },
             { "@type": "Organization", "name": "EMDR International Association (EMDRIA)" }
+          ]
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Counseling & Therapy Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "EMDR Therapy in St. Peters, MO",
+                "url": "https://perspectivecounselingstl.com/emdr-therapy-st-peters/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Registered Play Therapy (RPT) in St. Peters, MO",
+                "url": "https://perspectivecounselingstl.com/play-therapy-st-peters/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Online Telehealth Counseling Across Missouri",
+                "url": "https://perspectivecounselingstl.com/missouri-telehealth/"
+              }
+            }
           ]
         }
       },
@@ -905,6 +235,7 @@
             <p>
               Certified EMDR therapy (EMDRIA) supporting autonomic nervous-system healing from past trauma, overwhelming experiences, and attachment wounds.
             </p>
+            <a href="/emdr-therapy-st-peters/" class="card-link">Learn about EMDR Therapy &rarr;</a>
           </article>
 
           <article class="card">
@@ -913,6 +244,7 @@
             <p>
               Developmentally attuned Registered Play Therapy led by a former elementary teacher and school counselor—helping kids process big feelings safely.
             </p>
+            <a href="/play-therapy-st-peters/" class="card-link">Learn about Play Therapy &rarr;</a>
           </article>
 
           <article class="card">
@@ -921,6 +253,7 @@
             <p>
               Support for anxiety, depression, student life pressures, parenting stress, and major life changes using holistic, strength-based care.
             </p>
+            <a href="/missouri-telehealth/" class="card-link">In-Person &amp; Missouri Telehealth &rarr;</a>
           </article>
 
           <article class="card">
@@ -1198,11 +531,12 @@
           </p>
         </div>
         <div>
-          <h4>Quick Links</h4>
+          <h4>Specialties &amp; Links</h4>
           <ul>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#about">About Melynda</a></li>
-            <li><a href="#insurance">Insurance</a></li>
+            <li><a href="/emdr-therapy-st-peters/">EMDR Therapy in St. Peters</a></li>
+            <li><a href="/play-therapy-st-peters/">Play Therapy (RPT)</a></li>
+            <li><a href="/missouri-telehealth/">Missouri Telehealth</a></li>
+            <li><a href="#insurance">Insurance &amp; Headway</a></li>
             <li><a href="#contact">Office &amp; Location</a></li>
           </ul>
         </div>
